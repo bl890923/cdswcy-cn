@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0;" name="viewport" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="format-detection" content="telephone=no" />
+<title>技术交流 - 成都舜王彩印（手机版）</title>
+<meta name="keywords" content="技术交流,印刷行业资讯,成都印刷新闻,印刷技术交流,成都印刷厂,成都舜王科技有限公司" />
+<meta name="description" content="技术交流栏目汇总印刷行业动态、工艺经验与公司公告，由成都舜王科技有限公司综合业务部（成都印刷网）持续更新，服务热线 400-999-0004。" />
+<link href="/mobile/css/ui.css" rel="stylesheet" type="text/css">
+
+
+<link rel="canonical" href="http://www.cdswcy.cn/xwzx/jsjl/147615285892.html">
+<script type="text/javascript" src="/mobile/js/pagemode.js"></script>
+  <link rel="stylesheet" type="text/css" href="/css/common.css" />
+</head>
+<body>
+<div class="wrap">
+  <div class="hd">
+    <a class="logo" href="/mobile/"><img src="/cdn/ys/images/LOGO.png" alt="成都舜王科技有限公司综合业务部"></a>
+    <div class="tel"><em>服务热线</em><b>400-999-0004</b></div>
+  </div>
+  <div class="nav">
+    <a class="" href="/mobile/">网站首页</a>
+    <a class="" href="/mobile/cpzx/">产品中心</a>
+    <a class="" href="/mobile/cgal/">成功案例</a>
+    <a class="on" href="/mobile/xwzx/">新闻中心</a>
+    <a class="" href="/mobile/gywm/">关于我们</a>
+    <a class="" href="/mobile/gywm/ryzz/">荣誉资质</a>
+    <a class="" href="/mobile/gywm/hzhb/">合作伙伴</a>
+    <a class="" href="/mobile/gywm/lxwm/">联系我们</a>
+  </div>
+  <div class="crumb"><a href="/mobile/">网站首页</a><i>›</i><span>网站安全：777权限与网站被挂木马之间的奥妙</span><a class="back" href="javascript:history.back()">返回</a></div>
+
+<div class="ProductDetailed">
+  <h3>网站安全：777权限与网站被挂木马之间的奥妙</h3>
+  <p class="newsDate">2016-10-11</p>
+  <div class="DetailedSpan"><p>某天VIP大讲堂微信群里的一位同学说网站被人挂马了，查了半天也查不到原因。艺龙SEO负责人刘明问了一句&ldquo;是不是技术把linux系统里网站的核心目录设置777文件权限了&rdquo;，同学查后发现果然如此。那么，777是什么？老虎机吗？爱偷懒的程序员都该会心一笑，省事大法啊。这简单的数字背后代表了一套伟大的文件权限控制思想。于是赶紧请刘明长叙一篇，让我们随着刘明的解释慢慢理解。</p> <p><strong>一、当用户访问一个网页</strong></p> <p>这个时候，你的服务器内部发生了什么，请参考下图。其中任何一个环节有漏洞，都会出问题。注意，本图片只代表个人理解，并非真实流程。</p> <p><strong>二、文件的权限只有三种</strong></p> <p>查询一下linux的标准文档，就知道。文件分为，读、写、执行三种权限。</p> <p>r Read 可以打开并读取内容。</p> <p>w Write 可以修改内容，增加内容，甚至删除内容。</p> <p>x Execute 可以当做可执行程序，或者shell脚本执行。</p> <p>特别注意，对于目录来说，x表示可以浏览他里头都有什么文件。</p> <p><strong>三、文件权限针对的是三类用户。</strong></p> <p>owner 文件所有者，或者说是创建了这个文件的人。</p> <p>group 文件所在的组，一个组可以包含很多个owner，但不一定包含当前文件这个owner。</p> <p>other 其他人，也就是除了当前这个owner，除了当前这个group外的所有人。</p> <p><strong>四、实际是什么样子的。</strong></p> <p>linux中所有文件都需要记录这3种权限和3种人群。3x3=9，再加上一个标记表示&ldquo;这是不是一个目录&rdquo;，一共10个标记。如图所示，</p> <p>这12行表示12个文件，都是一个叫sin的人创建都，而且sin的分组是staff。</p> <p><strong>五、详细解释一下。</strong></p> <p>我们从前到后逐一说一遍。写着子母(drwx)的，表示有这个权限。写着横线(-)的，表示没有这个权限。</p> <p>drwxrwxrwx</p> <p>1: 这是不是一个文件夹。d表示是，-表示否。（如果写的是l，可以理解为他是快捷方式）</p> <p>2：owner是否可以读取这个文件的内容。r表示是，-表示否。</p> <p>3：owner是否可以改写这个文件的内容。w表示是，-表示否。</p> <p>4: owner是否可以执行这个文件。x表示是，-表示否</p> <p>5：group是否可以读取这个文件的内容。r表示是，-表示否。</p> <p>6: group是否可以改写这个文件的内容。w表示是，-表示否。</p> <p>7: group是否可以执行这个文件。x表示是，-表示否。</p> <p>8: other是否可以读取这个文件的内容。r表示是，-表示否。</p> <p>9：other是否可以改写这个文件的内容。w表示是，-表示否。</p> <p>10：other是否可以执行这个文件。x表示是，-表示否。</p> <p><strong>六、怎么用数字方便的表示文件权限。</strong></p> <p>因为10个位置中，第1个不是权限，我们就只看后边9个位置。</p> <p>如何把这个权限转化成数字呢？</p> <p>rwxrw-r--</p> <p>owner group other</p> <p>符号 r w x r w - r - -</p> <p>二进制1 1 1 1 1 0 1 0 0</p> <p>相加之和 7 6 4</p> <p>111 = 2^2 + 2^1 + 2^0 = 7</p> <p>110 = 2^2 + 2^1 =6</p> <p>100 = 2^2 = 4</p> <p>所以rwxrw-r--就变成了：764</p> <p><strong>七、常用的权限数字</strong></p> <p>常用更改文件权限的命令，xxx代表文件名</p> <p>600 只有owner有读和写的权限</p> <p>644 owner有读和写的权限，group只有读的权限</p> <p>700 只有ower有读和写以及执行的权限</p> <p>666 owner,group,other都有读和写的权限</p> <p>777 owner,group,other都有读和写以及执行的权限</p> <p><strong>八、终于讲到正题了</strong></p> <p>讲了这么说，你应该明白777的意思就是，任何人可以干任何事。那等于什么权限都没设啊！linux再安全也架不住自己人刻意制造漏洞吧。这完全等同于把钢铁侠屁股上的材料换成了窗户纸。</p> <p>linux的安全原则是最小权限原则，能不给的权限就不要给。而很多懒惰或者新手的程序员往往为了省事使用最大权限。</p> <p>有的人问，网站需要上传图片，需要w很正常，否则图片放哪呢。那我想问，你家的房子，是不是可以随便挪动？冰箱能挪动，承重墙能挪的动吗？请注意，客厅，卧室，厕所，厨房的空间都是rw的，但是承重墙只能是r的，不能随便w。</p> <p><strong>同理，网站核心代码是不可写的，只能可读。</strong></p> <p><br /> 学会了权限的基本支持，怎么运用呢？(只能说大概意思，具体应该怎么部署，还是找专业都运维同学问吧，我好久没碰web了。)</p> <p>假设我把核心代码放在/var/www/，我把图片放在/var/pic/。前者目录rw，里头所有文件r。后者本身w，里头所有文件r</p> <p>webserver只能解析/var/www/里的文件，不能执行/var/pic/里的。这样不至于让人家把木马程序放到/var/pic/里执行。</p> <p>由于每个网站使用的语言都不一样，无法做一个统一说明，只能举几个例子。假如你的网站使用php语言，植入的木马基本也都是php语言写的命令。</p> <p>可以分别试试这两个命令，因为php木马常用eval和create_function来做坏事（说/var/www/路径不存在的同学，面壁思过10分钟）。</p> <p>grep &quot;eval(&quot; /var/www/* -r</p> <p>grep &quot;create_function(&quot; /var/www/* -r</p> <p>请注意，并不是没有用777权限，就万无一失了，web的漏洞多如牛毛，无孔不入，本文章只是抛砖引玉。</p> <p><strong>舜王科技企业文化部&nbsp;&nbsp;&nbsp;&nbsp; 采编</strong></p> <p><strong>2016年10月11日</strong></p></div>
+</div>
+  
+  <div class="ft">
+    <div class="fn">
+      <a href="/mobile/">网站首页</a>
+      <a href="/mobile/cpzx/">产品中心</a>
+      <a href="/mobile/cgal/">成功案例</a>
+      <a href="/mobile/xwzx/">新闻中心</a>
+      <a href="/mobile/gywm/">关于我们</a>
+      <a href="/mobile/gywm/ryzz/">荣誉资质</a>
+      <a href="/mobile/gywm/hzhb/">合作伙伴</a>
+      <a href="/mobile/gywm/lxwm/">联系我们</a>
+    </div>
+    <div class="fbrand">
+      <div><b>成都舜王科技有限公司综合业务部</b><i>设计 · 印刷 · 生产 · 一站式服务</i></div>
+      <img class="fqr" src="/cdn/ys/mobile/images/code.jpg" alt="微信二维码">
+    </div>
+    <div class="faddr">
+      <p><span>营业</span>成都市成华区双桥路171号附7号商铺</p>
+      <p><span>工厂</span>成都市龙泉驿总部工业园成宏路66号</p>
+      <p><span>办公</span>成都市武侯区武清五路77号二单元10层</p>
+    </div>
+    <div class="ftel"><a href="tel:4009990004">400-999-0004</a><i>全国统一服务热线</i></div>
+    <div class="cp">成都舜王科技有限公司综合业务部©版权所有<br>投诉电话 028-84721238　邮箱 89bl@163.com<br>工业和信息化部互联网站备案：<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">蜀ICP备11031375号-1</a></div>
+  </div>
+</div>
+
+<div class="bar">
+  <a href="/mobile/cpzx/">产品中心</a>
+  <a href="/mobile/gywm/lxwm/">联系我们</a>
+  <a class="call" href="tel:4009990004">电话咨询</a>
+</div>
+</body>
+</html>
