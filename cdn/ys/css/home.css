@@ -3,7 +3,7 @@
 /*广告轮播*/
 
 
-.gglb{width:100%; height:500px; }
+.promoBandWrap{width:100%; height:500px; }
 .lbBtn{width:1004px; height:500px; position:relative; margin:0 auto;}
 .lbBtnSpan{width:230px; height:230px; background:url(/cdn/ys/images/lbBtnBg.png) repeat; bottom:0; right:0; position:absolute; text-align:center;}
 .lbBtnSpan a{display:inline-block;  background:url(/cdn/ys/images/lbBtn.png) no-repeat; margin-top:66px;width:23px; height:23px;}
@@ -115,7 +115,7 @@
 
 
 /*广告栏*/
-.ggl{width:1004px; margin:0 auto;}
+.promoBand{width:1004px; margin:0 auto;}
 
 /*contBig*/
 .contBig{width:1004px; margin:21px auto 45px auto; overflow:hidden;}
@@ -168,7 +168,7 @@
 .news li a{width:185px; display:inline-block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis;}
 
 /*广告*/
-.contGgl{width:720px; height:200px; overflow:hidden; float:left; display:inline; margin:20px 0;}
+.contPromo{width:720px; height:200px; overflow:hidden; float:left; display:inline; margin:20px 0;}
 
 /*我要留言*/
 .wyly{width:660px; height:361px;}

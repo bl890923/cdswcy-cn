@@ -105,36 +105,36 @@
 .wyly h4{color:#01683d;font-size:14px;font-weight:400}
 
 /* ---------- 首页通栏广告（替代 gglImg_01 / gglImg_02） ---------- */
-.ggl .ggad{display:flex;align-items:center;justify-content:space-between;width:1004px;height:170px;
+.promoBand .promoCard{display:flex;align-items:center;justify-content:space-between;width:1004px;height:170px;
   box-sizing:border-box;padding:0 46px;position:relative;overflow:hidden;text-decoration:none;
   font-family:"Microsoft YaHei","PingFang SC",sans-serif}
-.ggl .ggad.g1{background:linear-gradient(115deg,#072b1d 0%,#0d6b45 62%,#0a5436 100%)}
-.ggl .ggad.g2{background:linear-gradient(115deg,#132b22 0%,#2c4a3b 55%,#0d3c29 100%)}
-.ggl .ggad:after{content:"";position:absolute;right:-60px;top:-90px;width:280px;height:280px;border:1px solid rgba(255,255,255,.13);border-radius:50%}
-.ggl .ggad .l{position:relative;max-width:620px}
-.ggl .ggad .l i{font-style:normal;font-size:11px;letter-spacing:4px;color:#e3c68d}
-.ggl .ggad .l b{display:block;font-size:25px;color:#fff;letter-spacing:1.5px;margin:10px 0 8px;font-weight:700}
-.ggl .ggad .l p{margin:0;font-size:13px;color:#c6d9cf;line-height:1.8}
-.ggl .ggad .r{position:relative;text-align:right;flex:0 0 auto}
-.ggl .ggad .r em{display:block;font-style:normal;font-size:11px;letter-spacing:2px;color:#e3c68d;margin-bottom:6px}
-.ggl .ggad .r strong{display:block;font-size:30px;color:#fff;letter-spacing:1px;line-height:1.2}
-.ggl .ggad .r span{display:inline-block;margin-top:12px;padding:8px 18px;background:#f2dba4;color:#0a4a33;font-size:12.5px;border-radius:2px;transition:.2s}
-.ggl .ggad:hover .r span{background:#fff;padding-right:24px}
+.promoBand .promoCard.v1{background:linear-gradient(115deg,#072b1d 0%,#0d6b45 62%,#0a5436 100%)}
+.promoBand .promoCard.v2{background:linear-gradient(115deg,#132b22 0%,#2c4a3b 55%,#0d3c29 100%)}
+.promoBand .promoCard:after{content:"";position:absolute;right:-60px;top:-90px;width:280px;height:280px;border:1px solid rgba(255,255,255,.13);border-radius:50%}
+.promoBand .promoCard .l{position:relative;max-width:620px}
+.promoBand .promoCard .l i{font-style:normal;font-size:11px;letter-spacing:4px;color:#e3c68d}
+.promoBand .promoCard .l b{display:block;font-size:25px;color:#fff;letter-spacing:1.5px;margin:10px 0 8px;font-weight:700}
+.promoBand .promoCard .l p{margin:0;font-size:13px;color:#c6d9cf;line-height:1.8}
+.promoBand .promoCard .r{position:relative;text-align:right;flex:0 0 auto}
+.promoBand .promoCard .r em{display:block;font-style:normal;font-size:11px;letter-spacing:2px;color:#e3c68d;margin-bottom:6px}
+.promoBand .promoCard .r strong{display:block;font-size:30px;color:#fff;letter-spacing:1px;line-height:1.2}
+.promoBand .promoCard .r span{display:inline-block;margin-top:12px;padding:8px 18px;background:#f2dba4;color:#0a4a33;font-size:12.5px;border-radius:2px;transition:.2s}
+.promoBand .promoCard:hover .r span{background:#fff;padding-right:24px}
 
 /* ---------- 留言旁边的 720×200 广告（替代 contGglImg） ---------- */
-.contGgl .ggad2{display:flex;align-items:center;justify-content:space-between;width:720px;height:200px;
+.contPromo .promoCard2{display:flex;align-items:center;justify-content:space-between;width:720px;height:200px;
   box-sizing:border-box;padding:0 34px;background:linear-gradient(125deg,#0a4a33,#0d6b45 58%,#0b5b3c);
   position:relative;overflow:hidden;text-decoration:none;font-family:"Microsoft YaHei","PingFang SC",sans-serif}
-.contGgl .ggad2:after{content:"";position:absolute;right:-50px;top:-70px;width:220px;height:220px;border:1px solid rgba(255,255,255,.13);border-radius:50%}
-.contGgl .ggad2 .l{position:relative;max-width:400px}
-.contGgl .ggad2 .l i{font-style:normal;font-size:10px;letter-spacing:4px;color:#e3c68d}
-.contGgl .ggad2 .l b{display:block;font-size:20px;color:#fff;margin:9px 0 7px;letter-spacing:1px;font-weight:700;line-height:1.45}
-.contGgl .ggad2 .l p{margin:0;font-size:12.5px;color:#c6d9cf;line-height:1.75}
-.contGgl .ggad2 .r{position:relative;text-align:right;flex:0 0 auto}
-.contGgl .ggad2 .r em{display:block;font-style:normal;font-size:10.5px;letter-spacing:2px;color:#e3c68d;margin-bottom:5px}
-.contGgl .ggad2 .r strong{display:block;font-size:24px;color:#fff;letter-spacing:.5px;line-height:1.2}
-.contGgl .ggad2 .r span{display:inline-block;margin-top:10px;padding:7px 15px;background:#f2dba4;color:#0a4a33;font-size:12px;border-radius:2px}
-.contGgl .ggad2:hover .r span{background:#fff}
+.contPromo .promoCard2:after{content:"";position:absolute;right:-50px;top:-70px;width:220px;height:220px;border:1px solid rgba(255,255,255,.13);border-radius:50%}
+.contPromo .promoCard2 .l{position:relative;max-width:400px}
+.contPromo .promoCard2 .l i{font-style:normal;font-size:10px;letter-spacing:4px;color:#e3c68d}
+.contPromo .promoCard2 .l b{display:block;font-size:20px;color:#fff;margin:9px 0 7px;letter-spacing:1px;font-weight:700;line-height:1.45}
+.contPromo .promoCard2 .l p{margin:0;font-size:12.5px;color:#c6d9cf;line-height:1.75}
+.contPromo .promoCard2 .r{position:relative;text-align:right;flex:0 0 auto}
+.contPromo .promoCard2 .r em{display:block;font-style:normal;font-size:10.5px;letter-spacing:2px;color:#e3c68d;margin-bottom:5px}
+.contPromo .promoCard2 .r strong{display:block;font-size:24px;color:#fff;letter-spacing:.5px;line-height:1.2}
+.contPromo .promoCard2 .r span{display:inline-block;margin-top:10px;padding:7px 15px;background:#f2dba4;color:#0a4a33;font-size:12px;border-radius:2px}
+.contPromo .promoCard2:hover .r span{background:#fff}
 
 
 /* ---------- 全站内页通栏英雄区（统一版，参考联系我们） ---------- */
